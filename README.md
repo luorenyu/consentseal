@@ -1,4 +1,4 @@
-# ConsentSeal v2.0.0
+# ConsentSeal v2.0.1
 
 Cookie consent for Framer by [XianyuHouse](https://xianyuhouse.site). Set Google Consent Mode v2 defaults before tags run, control when embeds load and check a published page.
 
@@ -10,12 +10,12 @@ Preview for free on `*.framer.website`, `*.framer.app` and `localhost`. Anyone c
 
 | Plan | Production domains | Monthly (USD) | Yearly (USD) | Features |
 | --- | --- | ---: | ---: | --- |
-| Starter | 1 | Annual only | $9.90 | Synchronous `headStart` blocking, four Consent Mode v2 signals, one selected language and a small ConsentSeal credit |
+| Starter | 1 | $1 | $9.90 | Synchronous `headStart` blocking, four Consent Mode v2 signals, one selected language and a small ConsentSeal credit |
 | Solo | 1 | $5 | $49 | Removes the credit and adds 26 auto-detected languages and fixed-size embed placeholders |
 | Studio | Up to 10 | $15 | $149 | Everything in Solo, full Live Verifier acceptance reports, optional zero-PII GDPR Art. 7(1) consent receipts and CSV export |
 | Agency | Up to 25 client domains | $39 | $349 | Everything in Studio, Client Handoff Freeze Pack, white-label reports and priority support |
 
-Starter costs about $0.83/month billed annually. Creem is the Merchant of Record. Subscriptions renew at the selected interval. Cancel anytime. To request a [full refund within 14 days of purchase](https://consentseal.xianyuhouse.site/terms.html#refunds), email [xianyuhouse@gmail.com](mailto:xianyuhouse@gmail.com) with your order reference.
+Yearly billing saves up to 25% (Starter is $1/month or $9.90/year — $0.83/month, saving 18%). Creem is the Merchant of Record. Subscriptions renew at the selected interval. Cancel anytime. To request a [full refund within 14 days of purchase](https://consentseal.xianyuhouse.site/terms.html#refunds), email [xianyuhouse@gmail.com](mailto:xianyuhouse@gmail.com) with your order reference.
 
 While your Agency subscription is active, clients can keep the delivered configuration after Remix without a separate ConsentSeal account, a client credit card or traffic cutoffs. Keep your license key private.
 

@@ -2,6 +2,12 @@
 
 All notable changes to ConsentSeal are documented here.
 
+## [2.0.1] - 2026-12-28
+
+### Added
+- Monthly billing option for Starter (`$1/mo`, alongside `$9.90/yr` saving 18%) across the API, Framer plugin, storefront, and Marketplace listing assets.
+- 12-row, 4-tier visual feature comparison matrix below the pricing cards on `consentseal.xianyuhouse.site` with responsive sticky-column horizontal scrolling on mobile and full light/dark theme support.
+
 ## [1.0.0] - 2026-12-27
 
 ### Added
