@@ -1,41 +1,37 @@
-# ConsentSeal
+# ConsentSeal v2.0.0
 
-Ultra-light, zero-CLS, GDPR & Google Consent Mode v2 (GCM v2) cookie consent runtime and official Framer Plugin by [XianyuHouse](https://xianyuhouse.site).
+Cookie consent for Framer by [XianyuHouse](https://xianyuhouse.site). Set Google Consent Mode v2 defaults before tags run, control when embeds load and check a published page.
 
-- **Website & Live Verifier:** https://consentseal.xianyuhouse.site
-- **Bug Reports & Feature Requests:** https://github.com/luorenyu/consentseal/issues
-- **Support & Security:** xianyuhouse@gmail.com
+[Website](https://consentseal.xianyuhouse.site/) · [Live Verifier](https://consentseal.xianyuhouse.site/verifier.html) · [Report an issue](https://github.com/luorenyu/consentseal/issues) · [Support](mailto:xianyuhouse@gmail.com)
 
-## Highlights
+## Production subscriptions
 
-- **Tiny Zero-Dependency Runtime:**
-  - `head-boot.min.js`: `< 1.8 KB` gzipped (`1,838 B`) synchronous `headStart` script.
-  - `consentseal.min.js`: `< 6 KB` gzipped (`6,120 B`) Shadow DOM banner, preferences center, and embed placeholders.
-- **0.00 CLS Verified:** Fixed-overlay Shadow DOM UI and border-box-matched embed placeholders (YouTube, Vimeo, Google Maps, Cal.com, HubSpot).
-- **Google Consent Mode v2 Native:** Synchronously sets `ad_storage`, `analytics_storage`, `ad_user_data`, and `ad_personalization` to `'denied'` with `wait_for_update: 500` before downstream tags execute.
-- **True Prior-Script Blocking & SPA Route Guard:** Supports declarative `type="text/plain" data-consentseal="<category>"`, `data-cs-src="..."`, dynamic script/iframe guards, and Framer `history.pushState` / `popstate` transitions.
-- **26 Built-In Languages:** Auto-detects URL path prefix (`/de/`, `/fr/`, etc.), `<html lang>`, and `navigator.language` with zero dependency on paid locale add-ons.
-- **Global Privacy Control (GPC):** Automatically honors `navigator.globalPrivacyControl === true`.
-- **Zero Watermark:** No forced `Powered by` badge on paid production domains or free staging previews.
+Preview for free on `*.framer.website`, `*.framer.app` and `localhost`. Anyone can run a basic Live Verifier scan without an account. **Every custom production domain requires an active subscription license key.** All plans include unlimited pageviews and subpages.
 
-## Pricing (USD, One-Time Buyout)
+| Plan | Production domains | Monthly (USD) | Yearly (USD) | Features |
+| --- | --- | ---: | ---: | --- |
+| Starter | 1 | Annual only | $9.90 | Synchronous `headStart` blocking, four Consent Mode v2 signals, one selected language and a small ConsentSeal credit |
+| Solo | 1 | $5 | $49 | Removes the credit and adds 26 auto-detected languages and fixed-size embed placeholders |
+| Studio | Up to 10 | $15 | $149 | Everything in Solo, full Live Verifier acceptance reports, optional zero-PII GDPR Art. 7(1) consent receipts and CSV export |
+| Agency | Up to 25 client domains | $39 | $349 | Everything in Studio, Client Handoff Freeze Pack, white-label reports and priority support |
 
-| Tier | Scope | Price |
-| --- | --- | --- |
-| **Sandbox** | `*.framer.website`, `*.framer.app`, `localhost` | **$0 forever** |
-| **Solo** | 1 custom production domain | **$29 one-time** |
-| **Agency** | Unlimited client domains + Handoff Freeze Mode | **$99 launch** (standard $149) |
+Starter costs about $0.83/month billed annually. Creem is the Merchant of Record. Subscriptions renew at the selected interval. Cancel anytime. To request a [full refund within 14 days of purchase](https://consentseal.xianyuhouse.site/terms.html#refunds), email [xianyuhouse@gmail.com](mailto:xianyuhouse@gmail.com) with your order reference.
 
-## Privacy & Runtime Transparency
+While your Agency subscription is active, clients can keep the delivered configuration after Remix without a separate ConsentSeal account, a client credit card or traffic cutoffs. Keep your license key private.
 
-- Configuration is statically embedded into Framer `headStart` custom code (Client Handoff Freeze Mode).
-- Optional GDPR Art. 7(1) consent receipts send a `< 150 B` zero-PII JSON payload (`id`, `ts`, `cats`, `v`, `r`, `gpc`, `d`) — never IP addresses, cookies, emails, or User-Agent strings.
-- The Framer Plugin only contacts `consentseal.xianyuhouse.site` when you click **Run Compliance Audit** or **Validate License**.
+[Compare plans and model 36 months of costs](https://consentseal.xianyuhouse.site/#calculator)
 
-## Reporting Issues
+## Runtime and verification
 
-- **Bugs / Feature Requests:** Open an issue at https://github.com/luorenyu/consentseal/issues using the provided templates.
-- **Security Vulnerabilities:** Email `xianyuhouse@gmail.com` directly. See [SECURITY.md](./SECURITY.md).
+- The synchronous bootstrap (1,838 B gzipped) starts the four Google Consent Mode v2 parameters at `denied` in worldwide strict mode. The plugin also offers a European time-zone setting and Global Privacy Control support.
+- The Shadow DOM banner (6,132 B gzipped) supports card, bar and modal layouts. The four tiers measured **0.00 CLS** in the browser test fixture. Check your published page separately.
+- Solo, Studio and Agency can reserve space for YouTube, Vimeo, Google Maps, Cal.com and HubSpot embeds. The banner can detect the language from the URL, HTML or browser.
+- The verifier inspects published HTML. Confirm dynamic requests in a browser after accepting, rejecting and changing preferences. The scan cannot establish legal compliance.
+- Studio and Agency can enable receipts. Receipt records exclude raw IP addresses, email addresses, cookies and user-agent strings. See the [privacy policy](https://consentseal.xianyuhouse.site/privacy.html).
+
+## Support
+
+Report reproducible bugs and feature ideas in [GitHub Issues](https://github.com/luorenyu/consentseal/issues). Keep order references, license keys, unpublished URLs and visitor data out of public issues. For security reports, follow [SECURITY.md](./SECURITY.md).
 
 ## License
 
